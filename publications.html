@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Publications — Markus Hiller</title>
+<meta name="description" content="Full publication list of Markus Hiller — NeurIPS, TPAMI, ICLR, ICML, and more." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">Markus <span>Hiller</span></a>
+    <nav class="nav-links" id="navlinks">
+      <a href="index.html#about" onclick="closeBurger()">About</a>
+      <a href="index.html#research" onclick="closeBurger()">Research</a>
+      <a href="index.html#work" onclick="closeBurger()">Selected Work</a>
+      <a href="index.html#experience" onclick="closeBurger()">Experience</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="index.html#contact" class="nav-cta" onclick="closeBurger()">Contact</a>
+    </nav>
+    <button class="burger" onclick="toggleBurger()">☰</button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" style="padding-top:40px">
+    <a class="back" href="index.html">← Back to home</a>
+    <div class="sec-head" style="margin-top:8px"><div class="sec-kick">Publications</div><h2>Full publication list.</h2>
+      <p>Reverse-chronological. Filter by area or venue, and click any entry for a TL;DR, a short summary, and links. Earlier robotics and object-tracking work (since 2017) is available on Google Scholar.</p></div>
+    <div class="pub-toolbar" id="toolbar2"></div>
+    <div id="publist"></div>
+    <div class="pub-foot" style="margin-top:30px;text-align:left"><a class="btn btn-ghost" href="https://scholar.google.com/citations?user=TOb0sisAAAAJ&hl=en" target="_blank" rel="noopener">Full list on Google Scholar →</a></div>
+  </div>
+</main>
+
+<footer style="margin-top:60px">
+  <div class="wrap foot-in">
+    <div>© <span id="yr"></span> Markus Hiller · Melbourne, Australia</div>
+    <div>Research Fellow in AI, The University of Melbourne</div>
+  </div>
+</footer>
+
+<div class="modal-bg" id="modalbg" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script src="assets/papers.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

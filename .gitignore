@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+*.tmp
+.~lock.*#
+
+# Local drafts & working files (not part of the published site)
+design-a/
+design-b/
+hero-options.html
+CONTEXT.md
+assets/markus_original.jpg

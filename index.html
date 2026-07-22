@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Markus Hiller — Research Fellow in AI</title>
+<meta name="description" content="Markus Hiller, Research Fellow in Artificial Intelligence at the University of Melbourne, working on efficient and low-resource deep learning for vision and language." />
+<meta property="og:title" content="Markus Hiller — Research Fellow in AI" />
+<meta property="og:description" content="Efficient, low-resource deep learning for vision and language. Publications at NeurIPS, TPAMI, ICLR, and ICML." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">Markus <span>Hiller</span></a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#about" onclick="closeBurger()">About</a>
+      <a href="#research" onclick="closeBurger()">Research</a>
+      <a href="#work" onclick="closeBurger()">Selected Work</a>
+      <a href="#experience" onclick="closeBurger()">Experience</a>
+      <a href="publications.html">Publications</a>
+      <a href="#contact" class="nav-cta" onclick="closeBurger()">Contact</a>
+    </nav>
+    <button class="burger" onclick="toggleBurger()">☰</button>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Research Fellow in Artificial Intelligence</div>
+      <h1>Efficient deep learning for vision &amp; language.</h1>
+      <p class="lede">I develop <strong>efficient, low-resource</strong> methods and architectures that do more with less data and less compute, across vision and language.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">View selected work →</a>
+        <a href="assets/CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV</a>
+      </div>
+      <div class="social">
+        <a href="https://scholar.google.com/citations?user=TOb0sisAAAAJ&hl=en" target="_blank" rel="noopener">Google&nbsp;Scholar</a>
+        <a href="https://github.com/mrkshllr" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/markus-hiller-mrkshllr" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:markush.research@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="frame treat-matted">
+        <img src="assets/markus.jpg" alt="Markus Hiller" />
+        <span class="matcap">Melbourne, Australia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-kick">About</div><h2>Doing more with less.</h2></div>
+    <div class="about-grid">
+      <div>
+        <p>I'm a Research Fellow in Artificial Intelligence at <strong>The University of Melbourne</strong>, where I also completed my PhD on improving the efficiency of deep visual representation learning under Prof. Tom Drummond, Dr. Krista A. Ehinger, and A/Prof. Mehrtash Harandi.</p>
+        <p>My work sits at the intersection of <strong>efficient and low-resource deep learning</strong> and its applications, spanning efficient neural architectures, few-shot and low-data learning, the geometry of optimisation, and retrieval- and memory-integrated generative modelling across vision and language. Through doctoral co-supervision, it also reaches into diffusion-based medical image generation and 3D reconstruction.</p>
+        <p>Published contributions have appeared at venues including <strong>NeurIPS, TPAMI, ICLR, and ICML</strong>. Before my PhD, I worked on robotics, SLAM, and computer vision in Germany, in close collaboration with industry partners.</p>
+      </div>
+      <aside class="about-side">
+        <h4>At a glance</h4>
+        <ul>
+          <li>PhD, Computer Science (AI) · University of Melbourne</li>
+          <li>MSc Mechatronics (distinction) · FAU, Germany</li>
+          <li>Efficient DL · Vision · Language</li>
+          <li>Melbourne, Australia</li>
+        </ul>
+        <h4>Currently</h4>
+        <ul>
+          <li>Retrieval- &amp; memory-integrated generation</li>
+          <li>Geometry of optimisation &amp; continual learning</li>
+          <li>Efficient architectures (SSM · Transformer)</li>
+          <li>Co-supervising 2 PhD candidates</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="research" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-kick">Research Interests</div><h2>Four threads, one theme: efficiency.</h2>
+      <p>From how models are built to how they learn and where they apply, the connective tissue is doing more with less data, compute, and supervision.</p></div>
+    <div class="themes" id="themes"></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-kick">Selected &amp; Recent Works</div><h2>Publications, up close.</h2>
+      <p>Filter by area or venue. Click any card for a TL;DR, a short summary, and links.</p></div>
+    <div class="pub-toolbar" id="toolbar"></div>
+    <div class="grid" id="cardgrid"></div>
+    <div class="pub-foot"><a href="publications.html" class="btn btn-ghost">View all publications →</a></div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-kick">Recent Experience</div><h2>Where I've worked.</h2></div>
+    <div class="timeline">
+      <div class="tl-item"><div class="when">Sep 2024 – present</div><h3>Research Fellow in AI</h3><div class="org">The University of Melbourne</div><p>Retrieval- and memory-integrated generative modelling, efficient hybrid state-space / Transformer architectures, geometry-inspired optimisation, and continual learning across vision and language. Co-supervising two PhD candidates.</p></div>
+      <div class="tl-item"><div class="when">Apr 2020 – Sep 2024</div><h3>Graduate Researcher (PhD Candidate)</h3><div class="org">The University of Melbourne</div><p>Efficient attention architectures, few-shot and low-data image classification, better-conditioned meta-learning, and Transformer-based multi-object tracking.</p></div>
+      <div class="tl-item"><div class="when">May 2017 – Dec 2019</div><h3>Research &amp; Teaching Associate</h3><div class="org">Friedrich-Alexander University, Germany</div><p>Led environment-perception and navigation research in FORobotics (8 academic + 20 industry partners); semantic mapping, SLAM, and direct industry collaboration. Co-led the institute's Robotics Lab.</p></div>
+      <div class="tl-item"><div class="when">2015 – 2016</div><h3>Software Engineer (Competition &amp; Internship)</h3><div class="org">Audi AG, Germany</div><p>Computer vision for autonomous low-speed driving, winning the Audi Autonomous Driving Cup with team FAUtonOHM.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="recognition">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-kick">Recognition &amp; Service</div><h2>Awards &amp; peer review.</h2></div>
+    <div class="two-col">
+      <div>
+        <ul class="award-list">
+          <li><span class="yr">2026</span><span><strong>Gold Reviewer</strong>, ICML (highest reviewer status)</span></li>
+          <li><span class="yr">2026</span><span>Selected for the Machine Learning Summer School (MLSS), Melbourne</span></li>
+          <li><span class="yr">2024</span><span><strong>Outstanding Reviewer</strong>, ICLR · <strong>Best Reviewer</strong>, ICML</span></li>
+          <li><span class="yr">2023</span><span><strong>Top Reviewer</strong>, NeurIPS</span></li>
+          <li><span class="yr">2021–25</span><span>Melbourne Research Scholarship (full PhD scholarship)</span></li>
+          <li><span class="yr">2016</span><span>Winner, Audi Autonomous Driving Cup (€10,000)</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="serv-block"><h4>Conference reviewing</h4><p>NeurIPS (since 2022), ICLR (since 2023), ICML (since 2023), IROS (2019–2022), ACCV (2022).</p></div>
+        <div class="serv-block"><h4>Journal reviewing</h4><p>IEEE TPAMI (since 2023), TMLR (since 2026), IEEE RA-L (2022).</p></div>
+        <div class="serv-block"><h4>Volunteering</h4><p>EACL (2023).</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-in">
+    <div class="sec-kick" style="color:var(--sienna)">Get in touch</div>
+    <h2>Open to research collaboration &amp; roles.</h2>
+    <p>Whether you're building a research team, looking for a collaborator, or want to talk efficient deep learning, I'd be glad to hear from you.</p>
+    <div class="hero-cta">
+      <a href="mailto:markush.research@gmail.com" class="btn btn-primary">markush.research@gmail.com</a>
+      <a href="https://scholar.google.com/citations?user=TOb0sisAAAAJ&hl=en" target="_blank" rel="noopener" class="btn btn-ghost">Google Scholar</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>© <span id="yr"></span> Markus Hiller · Melbourne, Australia</div>
+    <div>Research Fellow in AI, The University of Melbourne</div>
+  </div>
+</footer>
+
+<div class="modal-bg" id="modalbg" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script src="assets/papers.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
