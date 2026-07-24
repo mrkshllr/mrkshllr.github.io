@@ -1,10 +1,10 @@
 :root{
-  --paper:#faf8f3; --paper-2:#f3efe6; --ink:#211f1a; --muted:#6a655b;
-  --line:#e6ded1; --line-2:#d9cfbe;
-  --accent:#186a5f; --accent-soft:#e2efec; --accent-ink:#0f4a42;
-  --sienna:#b1552c; --sienna-soft:#f6e7dd;
+  --paper:#f8f7f4; --paper-2:#ecebe6; --ink:#1b2027; --muted:#5f6570;
+  --line:#e3e2dc; --line-2:#d2d1ca;
+  --accent:#20406a; --accent-soft:#e2e8f1; --accent-ink:#152a49;
+  --sienna:#b06a3a; --sienna-soft:#f4e6da;
   --radius:14px; --maxw:1080px;
-  --shadow:0 1px 2px rgba(33,31,26,.04), 0 8px 30px rgba(33,31,26,.06);
+  --shadow:0 1px 2px rgba(20,26,37,.05), 0 8px 30px rgba(20,26,37,.07);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -64,7 +64,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.82);
 
 /* SECTIONS */
 section{padding:74px 0}
-.sec-head{margin-bottom:38px;max-width:60ch}
+.sec-head{margin-bottom:38px}
 .sec-kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sienna);font-weight:600;margin-bottom:12px}
 .sec-head h2{font-size:clamp(28px,3.4vw,38px)}
 .sec-head p{color:var(--muted);margin-top:14px;font-size:18px}
@@ -197,3 +197,18 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:13.5px;color:va
 .portrait .frame.treat-matted img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px;display:block}
 /* caption: `bottom` moves it up/down (bigger = higher, toward photo); the 3rd padding value above = height of the white strip it sits in */
 .portrait .frame.treat-matted .matcap{position:absolute;left:0;right:0;bottom:-4px;text-align:center;font-family:Fraunces,serif;font-style:italic;font-size:15px;color:var(--muted)}
+
+/* Hero title: pin a LOW optical size for the plainer, bolder ampersand (the look you liked).
+   Tweak the number below: lower (9) = chunkier/plainer · ~40 stays plain · 60+ turns ornate. */
+.hero h1{font-variation-settings:"opsz" 10,"wght" 650}
+
+/* About sidebar — fact grid (Profile / Option 3) + focus chips (Option 1) */
+.about-side .facts{list-style:none;margin:0 0 30px;padding:0}
+.about-side .facts li{display:grid;grid-template-columns:50px 1fr;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px;color:var(--ink)}
+.about-side .facts li:last-child{border:0}
+.about-side .facts .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:600;padding-top:3px}
+.about-side .foc{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 4px;padding:0;list-style:none}
+.about-side .foc li{font-size:12.5px;background:var(--accent-soft);color:var(--accent-ink);border:1px solid var(--accent-soft);border-radius:100px;padding:4px 11px}
+
+/* Balance section headings and intro paragraphs so short words don't orphan onto a half-empty line */
+.sec-head h2, .sec-head p, .hero .lede, .contact p{text-wrap:balance}
