@@ -159,6 +159,15 @@ section{padding:74px 0}
 .modal .teaser img{width:100%;height:100%;object-fit:cover}
 .modal .teaser .vv{font-family:Fraunces,serif;font-size:46px;font-weight:600;color:rgba(255,255,255,.92)}
 .modal .teaser .badge{position:absolute;bottom:12px;right:14px;font-size:11px;background:rgba(0,0,0,.28);color:#fff;padding:4px 10px;border-radius:6px;letter-spacing:.03em}
+.modal .teaser.fallback{justify-content:flex-start;gap:32px;padding:28px 64px 28px 72px;background:linear-gradient(135deg,var(--venue-1),var(--venue-2));isolation:isolate}
+.modal .teaser.fallback::before,.modal .teaser.fallback::after{content:"";position:absolute;z-index:-1;border-radius:50%;background:rgba(255,255,255,.13)}
+.modal .teaser.fallback::before{width:250px;height:250px;right:-80px;top:-120px}
+.modal .teaser.fallback::after{width:170px;height:170px;right:90px;bottom:-135px;background:rgba(255,255,255,.09)}
+.fallback-mark{width:100px;height:100px;flex:0 0 100px;border:1px solid rgba(255,255,255,.42);border-radius:14px;background:rgba(255,255,255,.13);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#fff;font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600;line-height:1.05;box-shadow:inset 0 1px rgba(255,255,255,.18)}
+.fallback-copy{display:flex;flex-direction:column;align-items:flex-start;color:#fff;min-width:0}
+.fallback-copy span{font-size:10.5px;font-weight:700;letter-spacing:.16em;opacity:.83;margin-bottom:5px}
+.fallback-copy strong{font-family:Fraunces,Georgia,serif;font-size:38px;font-weight:600;line-height:1.05;letter-spacing:-.01em}
+.fallback-copy small{margin-top:7px;font-size:13.5px;line-height:1.3;opacity:.88}
 .modal-body{padding:26px 30px 30px}
 .modal .close{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.9);border:0;width:34px;height:34px;border-radius:50%;font-size:19px;cursor:pointer;color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
 .modal .tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
@@ -186,7 +195,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:13.5px;color:va
   .nav-links.show a{padding:12px 28px}
   .burger{display:block}
 }
-@media(max-width:560px){.grid{grid-template-columns:1fr}.pub-row{grid-template-columns:1fr}.pub-year{font-size:16px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.pub-row{grid-template-columns:1fr}.pub-year{font-size:16px}.modal .teaser.fallback{gap:18px;padding:24px 28px}.fallback-mark{width:76px;height:76px;flex-basis:76px;font-size:20px}.fallback-copy strong{font-size:30px}.fallback-copy small{font-size:12px}}
 
 /* ---- Hero image treatments — swap the class on .portrait .frame ---- */
 .portrait .frame.treat-duotone img{filter:grayscale(.38) sepia(.32) saturate(1.14) hue-rotate(-11deg) contrast(1.03) brightness(1.03)}

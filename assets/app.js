@@ -88,9 +88,13 @@ function openModal(id){
   linkTypes.forEach(([key,label])=>{
     if(p.links[key])ml.push(`<a class="btn btn-ghost" href="${p.links[key]}" target="_blank" rel="noopener">${label} ↗</a>`);
   });
+  const venueKind=p.tier==='pre'?'PREPRINT':p.venue==='TPAMI'?'JOURNAL ARTICLE':p.venue==='Thesis'?'DOCTORAL THESIS':p.venue==='Report'?'PROJECT REPORT':'CONFERENCE PAPER';
   const teaser=p.img
     ? `<div class="teaser" style="background:linear-gradient(140deg,${p.c1},${p.c2})"><img src="${p.img}" alt="${p.title} — teaser figure" loading="lazy"></div>`
-    : `<div class="teaser" style="background:linear-gradient(140deg,${p.c1},${p.c2})"><div class="vv">${p.venue}</div></div>`;
+    : `<div class="teaser fallback" style="--venue-1:${p.c1};--venue-2:${p.c2}">
+        <div class="fallback-mark">${p.venue}</div>
+        <div class="fallback-copy"><span>${venueKind}</span><strong>${p.venue}</strong><small>${p.venueName||p.venueFull}</small></div>
+      </div>`;
   document.getElementById('modal').innerHTML=`
     ${teaser}
     <button class="close" onclick="closeModal()">×</button>
