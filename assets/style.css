@@ -211,7 +211,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:13.5px;color:va
 .about-side .foc li{font-size:12.5px;background:var(--accent-soft);color:var(--accent-ink);border:1px solid var(--accent-soft);border-radius:100px;padding:4px 11px}
 
 /* Balance section headings and intro paragraphs so short words don't orphan onto a half-empty line */
-.sec-head h2 p{text-wrap:balance}
+.sec-head h2a p{text-wrap:balance}
 /* .sec-head h2, .sec-head p, .hero .lede, .contact p{text-wrap:balance} */
 
 /* Robotics-venue tag — a light teal-blue so robotics conference venues (ECMR, IROS, FUSION, ISR, PLANS)
