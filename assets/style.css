@@ -145,7 +145,7 @@ section{padding:74px 0}
 .pub-row{display:grid;grid-template-columns:88px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:start}
 .pub-row:hover h3{color:var(--accent-ink)}
 .pub-year{font-family:Fraunces,serif;font-size:22px;font-weight:600;color:var(--accent-ink)}
-.pub-row .tags{margin:0 0 8px}
+.pub-row .tags{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 8px}
 .pub-row h3{font-size:18px;margin-bottom:6px;transition:color .15s}
 .pub-row .auth{font-size:14px;color:var(--muted)}
 .pub-row .tldr{font-size:14.5px;color:#43403a;margin-top:8px;max-width:70ch}
@@ -160,7 +160,7 @@ section{padding:74px 0}
 .modal .teaser .badge{position:absolute;bottom:12px;right:14px;font-size:11px;background:rgba(0,0,0,.28);color:#fff;padding:4px 10px;border-radius:6px;letter-spacing:.03em}
 .modal-body{padding:26px 30px 30px}
 .modal .close{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.9);border:0;width:34px;height:34px;border-radius:50%;font-size:19px;cursor:pointer;color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
-.modal .tags{margin-bottom:14px}
+.modal .tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
 .modal h3{font-size:23px;line-height:1.2;margin-bottom:10px}
 .modal .auth{font-size:14px;color:var(--muted);margin-bottom:20px}
 .modal .tldr-box{background:var(--accent-soft);border-radius:12px;padding:15px 18px;margin-bottom:18px}
