@@ -22,7 +22,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.82);
   backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{font-family:Fraunces,serif;font-weight:600;font-size:20px;letter-spacing:-.01em;cursor:pointer}
-.brand span{color:var(--accent)}
+.brand span{color:inherit}
 .nav-links{display:flex;gap:30px;align-items:center}
 .nav-links a{font-size:14.5px;color:var(--muted);text-decoration:none;font-weight:500;transition:color .15s}
 .nav-links a:hover{color:var(--ink)}
@@ -32,10 +32,10 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.82);
 
 /* HERO */
 .hero{padding:78px 0 58px}
-.hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:56px;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:56px;align-items:center}
 .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:20px}
 .hero h1{font-size:clamp(40px,5.4vw,62px);margin-bottom:22px}
-.hero .lede{font-size:20px;color:var(--muted);max-width:36ch;margin-bottom:30px}
+.hero .lede{font-size:20px;color:var(--muted);max-width:78ch;margin-bottom:30px}
 .hero .lede strong{color:var(--ink);font-weight:600}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:100px;font-size:15px;font-weight:500;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:.16s}
@@ -211,4 +211,9 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:13.5px;color:va
 .about-side .foc li{font-size:12.5px;background:var(--accent-soft);color:var(--accent-ink);border:1px solid var(--accent-soft);border-radius:100px;padding:4px 11px}
 
 /* Balance section headings and intro paragraphs so short words don't orphan onto a half-empty line */
-.sec-head h2, .sec-head p, .hero .lede, .contact p{text-wrap:balance}
+.sec-head h2 p{text-wrap:balance}
+/* .sec-head h2, .sec-head p, .hero .lede, .contact p{text-wrap:balance} */
+
+/* Robotics-venue tag — a light teal-blue so robotics conference venues (ECMR, IROS, FUSION, ISR, PLANS)
+   read as their own colour, distinct from the neutral grey area tags and the navy/copper venue tags. */
+.vtag.robo{background:#e1eef0;color:#1f5f66;border:1px solid #cadfe2}
