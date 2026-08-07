@@ -88,10 +88,11 @@ function openModal(id){
   linkTypes.forEach(([key,label])=>{
     if(p.links[key])ml.push(`<a class="btn btn-ghost" href="${p.links[key]}" target="_blank" rel="noopener">${label} ↗</a>`);
   });
+  const teaser=p.img
+    ? `<div class="teaser" style="background:linear-gradient(140deg,${p.c1},${p.c2})"><img src="${p.img}" alt="${p.title} — teaser figure" loading="lazy"></div>`
+    : `<div class="teaser" style="background:linear-gradient(140deg,${p.c1},${p.c2})"><div class="vv">${p.venue}</div></div>`;
   document.getElementById('modal').innerHTML=`
-    <div class="teaser" style="background:linear-gradient(140deg,${p.c1},${p.c2})">
-      <div class="vv">${p.venue}</div><div class="badge">teaser figure · swap in paper image</div>
-    </div>
+    ${teaser}
     <button class="close" onclick="closeModal()">×</button>
     <div class="modal-body">
       <div class="tags"><span class="vtag ${tierClass(p.tier)}">${p.venueFull}</span>${at}</div>

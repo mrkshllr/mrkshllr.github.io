@@ -31,12 +31,33 @@ Edit **`assets/papers.js`** only. Each entry looks like:
   venue:'NeurIPS', venueFull:'NeurIPS 2025', year:2025, date:'2025-12',
   tier:'top',                 // 'top' = top-tier venue · 'pre' = arXiv preprint · 'robo' = robotics conference · 'other'
   areas:['Efficient Architectures','Transformers'],
-  c1:'#186a5f', c2:'#0c3b35', // teaser gradient colours
+  c1:'#186a5f', c2:'#0c3b35', // teaser gradient colours (used as a fallback/placeholder, and visible
+                               // briefly while img loads)
+  img:'assets/img/shortid.jpg', // optional — real teaser image for the pop-up; omit to keep the
+                                 // gradient + venue-name placeholder
   tldr:'One-sentence takeaway.',
-  summary:'A few sentences of context.',
+  abstract:`The paper's real, verbatim abstract — use backticks so quotes don't need escaping.`,
   links:{arxiv:'https://arxiv.org/abs/...'}   // paper/pdf/code also supported
 }
 ```
+
+### Adding a teaser image
+
+The pop-up's teaser area is a fixed **680×180px** box (`.modal .teaser`), so images
+are cropped to fill it (`object-fit:cover`) — a wide, roughly 3.8:1 image works best;
+a figure with the interesting content centred vertically holds up well to cropping
+from top/bottom.
+
+1. Export the image at **2× resolution (≈1360×360px)** for retina screens.
+2. Save as **JPEG or WebP** (WebP is smaller for the same quality) and keep it
+   under roughly **150–250KB** — this is a decorative teaser, not a paper figure
+   people need to read in detail.
+3. Drop the file into **`assets/img/`** (create the folder if it doesn't exist yet),
+   named after the paper's `id`, e.g. `assets/img/svot.jpg`.
+4. Add `img:'assets/img/svot.jpg'` to that paper's entry in `papers.js`.
+
+Papers without an `img` field just keep showing the gradient + venue-name
+placeholder, so you can add images incrementally, no need to do all 16 at once.
 
 Newest entries go at the top (the list is rendered in file order). `date` is a
 `'YYYY-MM'` string — it drives the home-page "Selected & Recent Works" grid, so
