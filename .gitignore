@@ -9,3 +9,7 @@ design-b/
 hero-options.html
 CONTEXT.md
 assets/markus_original.jpg
+
+# Colorway previews (local only)
+preview-*.html
+assets/theme-*.css
