@@ -3,7 +3,7 @@ const THEMES=[
  {n:'01',t:'Memory & Retrieval-Integrated Models',d:'Bridging parametric models with external, searchable knowledge, a more efficient alternative to storing everything in weights.',tags:['Associative memories','Retrieval-integrated LLMs','Retrieval-guided diffusion']},
  {n:'02',t:'Efficient Architectures & Representations',d:'Getting more from less data and compute through better model design.',tags:['Visual representation learning','State-space models','Bi-directional transformers','Pixel-residual transformers']},
  {n:'03',t:'Optimisation Geometry & Learning Dynamics',d:'Studying optimisation geometry and learning dynamics to adapt quickly, learn continually, and train more efficiently.',tags:['Rapid few-shot adaptation','Few-shot generalisation','Meta-learning','Riemannian optimisation','Continual learning']},
- {n:'04',t:'Applications & Collaborative Research',d:'Taking efficient methods into real, collaborative problems.',tags:['3D CT generation','Efficient scaling laws','Spatial reasoning via RL']},
+ {n:'04',t:'Applications & Collaborative Research',d:'Taking efficient methods into real, collaborative problems.',tags:['3D CT generation','Efficient scaling laws','Spatial reasoning via RL','Multi-object tracking']},
 ];
 
 /* `abstract` is the paper's real, verbatim published abstract wherever one could be retrieved
