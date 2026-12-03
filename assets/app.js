@@ -92,7 +92,7 @@ function openModal(id){
   const teaser=p.img
     ? `<div class="teaser" style="background:linear-gradient(140deg,${p.c1},${p.c2})"><img src="${p.img}" alt="${p.title} — teaser figure" loading="lazy"></div>`
     : `<div class="teaser fallback" style="--venue-1:${p.c1};--venue-2:${p.c2}">
-        <div class="fallback-mark">${p.venue}</div>
+        <div class="fallback-mark${p.venue.length>5?' long':''}">${p.venue}</div>
         <div class="fallback-copy"><span>${venueKind}</span><strong>${p.venue}</strong><small>${p.venueName||p.venueFull}</small></div>
       </div>`;
   document.getElementById('modal').innerHTML=`
